@@ -101,3 +101,6 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-02
 - Addressed feedback from self code review
+
+## 2026-12-02
+- Investigated performance bottleneck, noted findings
