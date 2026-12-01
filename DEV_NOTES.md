@@ -104,3 +104,8 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-02
 - Investigated performance bottleneck, noted findings
+
+## 2026-12-02
+- Documented config options
+- Updated CI cache strategy
+- Checked for memory leaks in long-running path
