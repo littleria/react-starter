@@ -112,3 +112,6 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-09
 - Drafted initial implementation plan for v2
+
+## 2026-12-09
+- Removed unused variable declarations
