@@ -109,3 +109,6 @@ Personal development log — notes, findings, and ongoing work.
 - Documented config options
 - Updated CI cache strategy
 - Checked for memory leaks in long-running path
+
+## 2026-12-09
+- Drafted initial implementation plan for v2
