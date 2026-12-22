@@ -120,3 +120,7 @@ Personal development log — notes, findings, and ongoing work.
 - Ran linter, applied auto-fixes
 - Consolidated duplicate helper functions
 - Updated .gitignore to exclude build artifacts
+
+## 2026-12-23
+- Added CONTRIBUTING.md stub
+- Consolidated duplicate helper functions
