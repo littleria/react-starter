@@ -115,3 +115,8 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-09
 - Removed unused variable declarations
+
+## 2026-12-23
+- Ran linter, applied auto-fixes
+- Consolidated duplicate helper functions
+- Updated .gitignore to exclude build artifacts
